@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 /* style.css -n Group N */
 
 :root {
@@ -155,8 +155,9 @@ Navigation for all pages
    ===================================== */
 
 #header-img {
-    width: 100%;
-    height: auto;
+     width: 100%;
+    height: 300px;
+    object-fit: cover;
     display: block;
 }
 
@@ -278,7 +279,30 @@ Navigation for all pages
     font-weight: bold;
     margin-top: 20px;
 }
+  ----------------------
+  /* RECYCLE RESPOSIVE */
+  ----------------------
 
+
+@media (max-width: 600px) {
+    #header-img {
+        height: 200px;
+    }
+    .content-card,
+    .alternate-section,
+    .quiz-section {
+        margin: 15px;
+        padding: 18px;
+    }
+    .recycle-items {
+        flex-direction: column;
+    }
+    .quiz-section button {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+}
 
 /* ============================
      DONATE PAGE - Ana Clara
@@ -542,232 +566,4 @@ Navigation for all pages
 
 
 
-	
-=======
 
-/* Main page */
-body {
-    font-family: "Open Sans", sans-serif;
-    background-color: #F5EFE3;
-    color: #1F2A24;
-    margin: 0;
-    padding: 0;
-}
-
-/* Navigation */
-.navbar {
-    background-color: #2F4F3A;
-    padding: 15px;
-}
-
-.navbar .nav {
-    justify-content: center;
-    gap: 20px;
-}
-
-.navbar .nav-link {
-    font-family: "Poppins", sans-serif;
-    color: white;
-    margin: 10px;
-    text-decoration: none;
-}
-
-.navbar .nav-link:hover {
-    color: #BF8B2E;
-}
-
-.navbar .nav-link.active {
-    color: #BF8B2E;
-}
-
-/* Header image */
-.header {
-    width: 100%;
-}
-
-#header-img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    display: block;
-}
-
-/* Introduction */
-.contain {
-    text-align: center;
-    padding: 25px;
-    margin: 20px;
-}
-
-.contain h1 {
-    font-family: "Poppins", sans-serif;
-    color: #2F4F3A;
-}
-
-/* Headings */
-h1, h2, h3 {
-    font-family: "Poppins", sans-serif;
-    color: #2F4F3A;
-}
-
-h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-h3 {
-    margin-bottom: 10px;
-}
-
-/* Paragraphs */
-p {
-    line-height: 1.6;
-}
-
-/* Main content cards */
-.content-card {
-    background-color: #F3E6CC;
-    padding: 25px;
-    margin: 30px auto;
-    max-width: 1100px;
-    border-radius: 8px;
-}
-
-/* White alternate sections */
-.alternate-section {
-    background-color: #FFFFFF;
-    padding: 25px;
-    margin: 30px auto;
-    max-width: 1100px;
-    border-radius: 8px;
-}
-
-/* Recycling items */
-.recycle-items {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.recycle-item {
-    background-color: #FFFFFF;
-    padding: 20px;
-    border-radius: 8px;
-    flex: 1 1 200px;
-}
-
-/* Lists */
-ul {
-    line-height: 1.8;
-}
-
-/* Links */
-a {
-    color: #8A6420;
-}
-
-/* Quiz section */
-.quiz-section {
-    background-color: #FFFFFF;
-    padding: 25px;
-    margin: 30px auto;
-    max-width: 1100px;
-    border-radius: 8px;
-}
-
-#quiz {
-    background-color: #F5EFE3;
-    padding: 20px;
-    border-radius: 8px;
-}
-
-/* Individual quiz questions */
-.quiz-question {
-    margin-bottom: 25px;
-    padding: 15px;
-    border-bottom: 1px solid #D6C9B1;
-}
-
-/* Buttons */
-button {
-    background-color: #BF8B2E;
-    color: white;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 5px;
-    margin: 5px;
-    cursor: pointer;
-    font-family: "Poppins", sans-serif;
-}
-
-button:hover {
-    background-color: #8A6420;
-}
-
-button:disabled {
-    opacity: 0.8;
-    cursor: not-allowed;
-}
-
-/* Quiz result */
-#result {
-    font-weight: bold;
-    text-align: center;
-    margin-top: 20px;
-}
-
-/* Footer */
-.footer {
-    background-color: #2F4F3A;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-}
-
-.footer a {
-    color: white;
-    text-decoration: none;
-    margin: 5px;
-}
-
-.footer a:hover {
-    color: #BF8B2E;
-}
-
-.footer p {
-    margin: 8px;
-}
-
-/* Mobile layout */
-@media screen and (max-width: 600px) {
-
-    .navbar .nav {
-        flex-direction: column;
-        align-items: center;
-        gap: 5px;
-    }
-
-    #header-img {
-        height: 200px;
-    }
-
-    .content-card,
-    .alternate-section,
-    .quiz-section {
-        margin: 15px;
-        padding: 18px;
-    }
-
-    .recycle-items {
-        flex-direction: column;
-    }
-
-    button {
-        display: block;
-        width: 100%;
-        margin: 8px 0;
-    }
-}
->>>>>>> b8d1fe01cbf4b7104f708315d4962251c05238ac
