@@ -1,0 +1,117 @@
+<!--- Home Page by Sean --->
+<!--- emer/taylou I feel like an inventor in the works --->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Home - Small Changes, Big Impact</title>
+		<!--- Bootstrap --->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+		<!--- Google Fonts --->
+		<link rel="preconnect" href="https://googleapis.com">
+		<link rel="preconnect" href="https://gstatic.com" crossorigin>
+		<link href="https://googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+
+		<!--- Navigation bar --->
+		<div class="navbar">
+				<ul class="nav nav-underline">
+  					<li class="nav-item">
+   						 <a class="nav-link active" href="homePage.html" aria-current="page">Home</a>
+  					</li>
+					 <li class="nav-item">
+					    <a class="nav-link" href="#">Food & Clothes</a>
+					 </li>
+					 <li class="nav-item">
+					    <a class="nav-link" href="recycle.html">Recycle</a>
+					 </li>
+					 <li class="nav-item">
+					    <a class="nav-link" href="donate.html">Donate</a>
+					 </li>
+					</ul>
+			</div>
+
+		<!--- Header banner --->
+		<div class="hero-banner">
+			<h1 class="header-title-home">Small Change,<br> Big Impact.</h1> <!--- SOMEONE ELSE HAD A HEADER-TITLE OOPS --->
+			<img id="scbi-img" src="Images/home-header.png" alt="If you see this, an image didn't load.">
+		</div>
+
+		<!--- Main content --->
+		<div class="contain">
+			<p class="intro">
+				Welcome to our website about SDG 12. Here you can learn easy ways to reduce waste and help the planet every day.
+			</p>
+
+			<h2>What we can do</h2>
+
+			<!--- I'm proud of these cards... --->
+			<div class="donate-cards">
+
+				<div class="card">
+					<img class="circle-img" id="food-clothes-img" src="Images/home_foodnclothes.png" alt="If you see this, an image didn't load.">
+					<h3>Food/Clothes</h3>
+					<p class="card-info-text">Plan your meals and reuse old clothes so less goes into the bin.</p>
+				</div>
+
+				<div class="card">
+					<img class="circle-img" id="recycle-img" src="Images/home_recycle.png" alt="If you see this, an image also didn't load.">
+					<h3>Recycle</h3>
+					<p class="card-info-text">Check the labels and put paper, plastic, and glass in the right bins.</p>
+				</div>
+
+				<div class="card">
+					<img class="circle-img" id="donate-img" src="Images/home_donate.png" alt="If you see this, WHERE ARE THE IMAGES!?">
+					<h3>Donate</h3>
+					<p class="card-info-text">Give clothes and items you do not need anymore to local charities.</p>
+				</div>
+
+			</div>
+		</div>
+
+		<!--- I'm also proud of this too... --->
+		<div class="contain white-section">
+			<h2>Did you know?</h2>
+				<p id="fact">Around one third of all food made in the world gets wasted every year!</p>
+				<button onclick="changeFact()">Ooh, tell me more!</button>
+				<script>
+					const facts = [
+						"Around one third of all food made in the world gets wasted every year!",
+						"It takes 2,700 liters of water to make just one cotton t-shirt.",
+						"Recycling one aluminum can saves enough energy to run a TV for 3 hours."
+					];
+					let index = 0;
+
+					function changeFact() {
+						index = (index + 1) % facts.length;
+						document.getElementById("fact").innerText = facts[index];
+					}
+				</script>
+			</div>
+		</div>
+
+		<!-- Call to action -->
+		<div class="contain">
+			<h2>Ready to make a difference</h2>
+			<br>
+			<a href="donate.html">Find a charity</a>
+		</div>
+
+	<!--- Footer --->
+		<div class="footer">
+			<p>
+				<a href="index.html">Home</a> |
+				<a href="food-clothes.html">Food and Clothes</a> |
+				<a href="recycle.html">Recycle</a> |
+			<a href="donate.html">Donate</a>
+			</p>
+			<br>
+			<p>This page was created by Sean Michael Coleman</p>
+			<p> 2026 Ana Clara, Valentina Cuellar, Akhenaton Baswala, Sean Coleman</p>
+			<p>NCI Web Design Development Project SDG 12</p>
+		</div>
+	</body>
+</html>
