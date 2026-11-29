@@ -196,8 +196,6 @@ Navigation for all pages
       HOME PAGE - Sean
    ========================*/
 
-#
-
 .circle-img {
     width: 100px;
     height: 100px;
@@ -309,10 +307,14 @@ Navigation for all pages
 
 #header-subtitle {
     padding-bottom: 30px;
+    font-size: 2.2rem;
 }
 
-.donate-charities h2 {
+.donate-charities h3 {
+    font-size: 1.8rem;
     margin-bottom: 50px;
+    padding: 30px;
+    background-color: var(--color-card-bg);
 }
 
 /* Cards da página Donate */
@@ -366,8 +368,8 @@ Navigation for all pages
 /* Form */ 
 
 .form-suggest form {
-    background-color: var(--color-section-alt);
-    border: 1px solid var(--color-card-bg);
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-gold-dark);
     border-radius: 12px;
     padding: 30px;
     width: 95%;
@@ -431,7 +433,7 @@ Navigation for all pages
 }
 
 
-.donate-dorm .input-valid {
+.donate-form .input-valid {
     border-color: var(--color-green-dark);
 }
 
@@ -441,7 +443,9 @@ Navigation for all pages
 
 }
 
-/* ---------- Donate responsive ---------- */
+/*  -----------------
+    Donate responsive 
+    -----------------*/
 
 @media (max-width: 992px) {
     .header-donate .header-title { font-size: 3rem; left: 10%; }
