@@ -1,134 +1,17 @@
-/* style.css -n Group N */
 
-:root {
-  /* Accent (buttons, icons, details) */
-  --color-accent: #BF8B2E;      /* SDG 12 gold */
-
-  /* Gold links and text */
-  --color-gold-dark: #8A6420;   /* Dark gold */
-
-  /* Header, footer, headings */
-  --color-green-dark: #2F4F3A;  /* Dark green */
-
-  /* Backgrounds */
-  --color-bg: #F5EFE3;          /* Light beige - page background */
-  --color-card-bg: #F3E6CC;     /* Very light gold - card background */
-  --color-section-alt: #FFFFFF; /* White - alternating sections */
-
-  /* Main text */
-  --color-text: #1F2A24;        /* Greenish near-black */
-}
-
-/* Fonts Poppins and Open sans */
-
-
-/* Heading, nav, buttons */
-.poppins-regular {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-
-/* Body Text */
-.open-sans-<uniquifier> {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-}
-
-/* ========================
-   Base for all the pages
-   ========================= */
-
+/* Main page */
 body {
     font-family: "Open Sans", sans-serif;
+    background-color: #F5EFE3;
+    color: #1F2A24;
     margin: 0;
-    background-color: var(--color-bg);
-    color: var(--color-text);
-    font-family: "Open Sans", sans-serif;
-    text-align: center;
+    padding: 0;
 }
 
-h1, h2, h3 {
-    font-family: "Poppins", sans-serif;
-    color: var(--color-green-dark);
-}
-
-h2 {
-    margin-bottom: 20px;
-}
-
-h3 {
-    margin-bottom: 10px;
-}
-
-p {
-    line-height: 1.6;
-}
-
-ul {
-    line-height: 1.8;
-}
-
-a {
-    color: var(--color-gold-dark);
-}
-
-a:hover {
-    background-color: var(--color-green-dark);
-    transition: 0.3s;
-    padding: 15px;
-
-}
-
-a:disabled {
-    opacity: 0.8;
-    cursor: not-allowed;
-}
-
-/*============
-    Buttons 
- ============*/
-
-
-button {
-    background-color: var(--color-accent);
-    color: white;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 5px;
-    margin: 5px;
-    cursor: pointer;
-    font-family: "Poppins", sans-serif;
-}
-
-button:hover {
-    background-color: var(--color-gold-dark);
-    transition: 0.3s;
-}
-
-button:disabled {
-    opacity: 0.8;
-    cursor: not-allowed;
-}
-
-/* =====================
-Navigation for all pages 
-========================*/
-
+/* Navigation */
 .navbar {
-    background-color: var(--color-green-dark);
+    background-color: #2F4F3A;
     padding: 15px;
-}
-
-.nav-underline {
-    width: 100%;
-    font-size: 1.4rem;
-    padding: 20px;
 }
 
 .navbar .nav {
@@ -143,112 +26,77 @@ Navigation for all pages
     text-decoration: none;
 }
 
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-  color: var(--color-accent);
-  transition: 0.3s;
+.navbar .nav-link:hover {
+    color: #BF8B2E;
 }
 
-/*  ===================================
-     Header Image (Recycle and Donate)
-   ===================================== */
+.navbar .nav-link.active {
+    color: #BF8B2E;
+}
+
+/* Header image */
+.header {
+    width: 100%;
+}
 
 #header-img {
     width: 100%;
-    height: auto;
+    height: 300px;
+    object-fit: cover;
     display: block;
 }
 
-/* ===================================
-     Shared Section all the pages 
-   =================================== */
-
+/* Introduction */
 .contain {
+    text-align: center;
     padding: 25px;
     margin: 20px;
 }
 
-.contain h2 {
-	text-align: center;
-	font-size: 1.5rem;
+.contain h1 {
+    font-family: "Poppins", sans-serif;
+    color: #2F4F3A;
 }
 
-/* Cards (home + donate) */
-
-.donate-cards {
-  	display: flex;
-  	flex-wrap: wrap;
-  	justify-content: center;
-  	gap: 100px;
-
+/* Headings */
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    color: #2F4F3A;
 }
 
-.donate-cards .card {
-
-    max-width: 320px;
-    background-color: var(--color-card-bg);
-    padding: 20px;
-    border-radius: 10px;
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-
-/* ========================
-      HOME PAGE - Sean
-   ========================*/
-
-#
-
-.circle-img {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    background-color: white;
-    border: 2px solid var(--color-accent);
-    margin: 0 auto;
-    line-height: 100px;
+h3 {
+    margin-bottom: 10px;
 }
 
-.white-section {
-    background-color: var(--color-section-alt);
+/* Paragraphs */
+p {
+    line-height: 1.6;
 }
 
-.fact-card {
-    background-color: var(--color-bg);
-    border: 1px solid var(--color-accent);
-    border-radius: 10px;
-    padding: 20px;
-    max-width: 500px;
-    margin: 0 auto;
-}
-
-.cta-btn {
-    background-color: var(--color-accent);
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 10px;
-}
-
-/* ==============================
-      RECYCLE PAGE - Akhenaton
-   ==============================*/
-
-.content-card, .alternate-section, .quiz-section {
+/* Main content cards */
+.content-card {
+    background-color: #F3E6CC;
     padding: 25px;
     margin: 30px auto;
     max-width: 1100px;
     border-radius: 8px;
 }
 
-.content-card {
-    background-color: var(--color-card-bg);
+/* White alternate sections */
+.alternate-section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+    border-radius: 8px;
 }
 
-.alternate-section,
-.quiz-section {
-    background-color: var(--color-section-alt);
-}
-
+/* Recycling items */
 .recycle-items {
     display: flex;
     flex-wrap: wrap;
@@ -257,266 +105,77 @@ Navigation for all pages
 }
 
 .recycle-item {
-    background-color: var(--color-section-alt);
+    background-color: #FFFFFF;
     padding: 20px;
     border-radius: 8px;
     flex: 1 1 200px;
 }
 
+/* Lists */
+ul {
+    line-height: 1.8;
+}
+
+/* Links */
+a {
+    color: #8A6420;
+}
+
+/* Quiz section */
+.quiz-section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+    border-radius: 8px;
+}
+
 #quiz {
-    background-color: var(--color-bg);
+    background-color: #F5EFE3;
     padding: 20px;
     border-radius: 8px;
 }
 
+/* Individual quiz questions */
 .quiz-question {
     margin-bottom: 25px;
     padding: 15px;
     border-bottom: 1px solid #D6C9B1;
 }
 
+/* Buttons */
+button {
+    background-color: #BF8B2E;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+}
+
+button:hover {
+    background-color: #8A6420;
+}
+
+button:disabled {
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+/* Quiz result */
 #result {
     font-weight: bold;
+    text-align: center;
     margin-top: 20px;
 }
 
-
-/* ============================
-     DONATE PAGE - Ana Clara
-   ============================*/
-
-#main-img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-.header-donate {
-    position: relative;
-}
-
-.header-title {
-    font-family: "Poppins", sans-serif;
-    position: absolute;
-    top: 50%;
-    left: 15%;
-    transform: translateY(-50%);
-    margin: 0;
-    text-align: left;
-    font-size: 4rem;
-    font-weight: 500;
-}
-
-#header-subtitle {
-    padding-bottom: 30px;
-}
-
-.donate-charities h2 {
-    margin-bottom: 50px;
-}
-
-/* Cards da página Donate */
-.donate-charities .donate-cards {
-  gap: 60px;
-}
-
-.donate-charities .card {
-    max-width: 380px;
-    padding: 0;
-    overflow: hidden;
-}
-
-.donate-charities .card-img-top {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 0;
-}
-
-.donate-charities .card-body {
-    display: flex;
-    flex-direction: column;
-
-}
-
-.donate-charities .card-body .card-link {
-    margin-top: auto;
-    align-self: flex-start;
-    background-color: var(--color-accent);
-    color: white;
-    border: none;
-}
-
-.card-img-top {
-    width: 100%;
-}
-
-.card-link {
-    color: var(--color-accent);
-    background-color: var(--color-gold-dark);
-    border: 1px solid var(--color-gold-dark);
-    border-radius: 6px;
-
-}
-
-.card-link:hover {
-    background-color: var(--color-gold-dark);
-}
-
-/* Form */ 
-
-.form-suggest form {
-    background-color: var(--color-section-alt);
-    border: 1px solid var(--color-card-bg);
-    border-radius: 12px;
-    padding: 30px;
-    width: 95%;
-    margin: 40px auto;
-    text-align: left;
-}
-
-.donate-form legend {
-    font-family: "Poppins", sans-serif;
-    color: var(--color-green-dark);
-    text-align: center;
-    font-size: 2rem;
-    margin-bottom: 10px;
-}
-
-.donate-form label {
-    font-weight: 600;
-    color: var(--color-text);
-}
-
-
-.donate-form fieldset {
-    border: none;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.form-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
-}
-
-.form-field {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    flex: 1;
-    min-width: 200px;
-}
-
-.donate-form input, .donate-form textarea {
-    width: 100%;
-    resize: vertical;
-    border-radius: 8px;
-    padding: 10px 12px;
-    font-family: "Open Sans", sans-serif;
-    background-color: white;
-}
-
-.donate-form button {
-    align-self: flex-end;
-    padding: 8px 40px;
-    border-radius: 12px;
-}
-
-.error-message {
-    color: #B3261E;
-    font-size: 0.9rem;
-}
-
-
-.donate-dorm .input-valid {
-    border-color: var(--color-green-dark);
-}
-
-#form-success {
-    color: var(--color-green-dark);
-    font-weight: bold;
-
-}
-
-/* ---------- Donate responsive ---------- */
-
-@media (max-width: 992px) {
-    .header-donate .header-title { font-size: 3rem; left: 10%; }
-    .donate-charities .donate-cards { gap: 40px; }
-}
-
-@media (max-width: 768px) {
-
-    .navbar { 
-        padding: 5px; 
-    }
-    .nav-underline { 
-        font-size: 1rem; padding: 5px; 
-    }
-    .navbar .nav { 
-        gap: 0; 
-    }
-    .navbar .nav-link {
-        margin: 0;
-        padding: 8px 10px;
-        white-space: nowrap; 
-    }
-    .header-donate #main-img { 
-        height: 320px; 
-        object-fit: cover; 
-    }
-    .header-donate .header-title { 
-        font-size: 2.3rem; left: 8%; 
-    }
-    .donate-charities .donate-cards { 
-        gap: 30px; 
-        padding: 0 15px; 
-    }
-    .form-suggest .donate-form {
-         padding: 20px; 
-     }
-    .donate-form .form-row { 
-        gap: 20px; 
-    }
-}
-
-@media (max-width: 576px) {
-    .header-donate #main-img { 
-        height: 260px; 
-    }
-    .header-donate .header-title {
-        font-size: 1.8rem;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        text-align: center;
-        width: 90%;
-    }
-    .donate-charities .card { 
-        max-width: 100%; 
-    }
-    .donate-form legend { 
-        font-size: 1.5rem; 
-    }
-    .donate-form .form-field { 
-        min-width: 100%; 
-    }
-    .donate-form button { 
-        align-self: stretch; 
-    }
-}
-
-
-/* ==============================
-      FOOTER (All the pages)
-   ============================== */
-
+/* Footer */
 .footer {
-    background-color: var(--color-green-dark);
+    background-color: #2F4F3A;
     color: white;
-    border-top: 1px solid black;
+    text-align: center;
     padding: 20px;
     margin-top: 40px;
 }
@@ -528,13 +187,40 @@ Navigation for all pages
 }
 
 .footer a:hover {
-    color: var(--color-accent);
+    color: #BF8B2E;
 }
 
 .footer p {
     margin: 8px;
 }
 
+/* Mobile layout */
+@media screen and (max-width: 600px) {
 
+    .navbar .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
 
-	
+    #header-img {
+        height: 200px;
+    }
+
+    .content-card,
+    .alternate-section,
+    .quiz-section {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .recycle-items {
+        flex-direction: column;
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+}
