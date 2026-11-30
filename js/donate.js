@@ -55,6 +55,8 @@ form.addEventListener("submit", function (event) {
         formSuccess.textContent = `Thank you, ${userName}! We'll review your suggestion.`;
 
         form.reset();
+        messageCounter.textContent = "0 / 20 characters"; 
+        
         nameInput.classList.remove("input-valid");
         emailInput.classList.remove("input-valid");
         messageInput.classList.remove("input-valid");
@@ -77,6 +79,8 @@ function showError(input, errorElement, message) {
 	input.classList.add("input-error");
     input.classList.remove("input-valid");
 }
+
+
 function showValid(input, errorElement) {
 	errorElement.textContent = "";
     input.classList.add("input-valid");

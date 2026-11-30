@@ -222,6 +222,7 @@ Navigation for all pages
 	
 }
 
+
 .circle-img {
     width: 175px;
     height: 175px;
@@ -230,6 +231,15 @@ Navigation for all pages
     border: 2px solid var(--color-accent);
     margin: 0 auto;
     line-height: 100px;
+}
+
+.title-card {
+    margin-top: 10px;
+    padding: 10px
+}
+
+.white-section {
+    border-radius: 10px;
 }
 
 .white-section {
@@ -257,6 +267,14 @@ Navigation for all pages
     border-radius: 10px;
 }
 
+.button-charity {
+    color: white;
+    background-color: var(--color-accent);
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
 /* ==============================
       RECYCLE PAGE - Akhenaton
    ==============================*/
@@ -275,6 +293,12 @@ Navigation for all pages
 .alternate-section,
 .quiz-section {
     background-color: var(--color-section-alt);
+}
+
+.content-card ul,
+.alternate-section ul {
+    list-style: none;
+    padding-left: 0;
 }
 
 .recycle-items {
@@ -378,7 +402,7 @@ Navigation for all pages
 
 /* Cards da página Donate */
 .donate-charities .donate-cards {
-  gap: 60px;
+    gap: 60px;
 }
 
 .donate-charities .card {
@@ -422,6 +446,16 @@ Navigation for all pages
 
 .card-link:hover {
     background-color: var(--color-gold-dark);
+
+}
+
+.donate-charities .card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.donate-charities .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* Form */ 
@@ -534,6 +568,11 @@ Navigation for all pages
     .header-donate .header-title { 
         font-size: 2.3rem; left: 8%; 
     }
+
+    .text {
+        font-size: 1.1rem;
+    }
+
     .donate-charities .donate-cards { 
         gap: 30px; 
         padding: 0 15px; 
@@ -557,6 +596,11 @@ Navigation for all pages
         text-align: center;
         width: 90%;
     }
+
+    .text {
+        font-size: 1.1rem;
+    }
+
     .donate-charities .card { 
         max-width: 100%; 
     }
