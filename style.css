@@ -198,9 +198,33 @@ Navigation for all pages
       HOME PAGE - Sean
    ========================*/
 
+.hero-banner {
+    position: relative;
+	border: solid 1px #BF8B2E;
+}
+
+.header-title-home {
+	font-family: "Poppins", sans-serif;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	font-size: clamp(1.2rem, 4.5vw, 4rem);
+	font-weight: 500;
+	line-height: 1.2;
+}
+
+#scbi-img {
+	width: 100%;
+	height: auto;
+	display: block;
+	
+}
+
 .circle-img {
-    width: 100px;
-    height: 100px;
+    width: 175px;
+    height: 175px;
     border-radius: 50%;
     background-color: white;
     border: 2px solid var(--color-accent);
@@ -219,6 +243,10 @@ Navigation for all pages
     padding: 20px;
     max-width: 500px;
     margin: 0 auto;
+}
+/* I do my own thing. */
+.card-info-text {
+	color: #8A6420;
 }
 
 .cta-btn {
