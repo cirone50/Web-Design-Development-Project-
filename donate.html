@@ -2,7 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<!-- meta author -->
@@ -23,7 +22,7 @@
 			<div class="navbar">
 				<ul class="nav nav-underline">
   					<li class="nav-item">
-   						 <a class="nav-link " href="homePage.html">Home</a>
+   						 <a class="nav-link " href="index.html">Home</a>
   					</li>
 					 <li class="nav-item">
 					    <a class="nav-link" href="#">Food &amp; Clothes</a>
@@ -38,41 +37,41 @@
 			</div>
 			<!-- Header with image -->
 			<div class="header header-donate">
-				<img id="main-img" src="images/ac.foto_heading.jpg" alt="image_heading">
+				<img id="main-img" src="Images/ac.foto_heading.jpg" alt="Volunteers sorting donated clothes">
 				<h1 class="header-title">find a charity and<br>make a difference</h1>
 			</div>
 			<div class="contain">
 				<h2 id="header-subtitle">Why donate?</h2>
-				<h2 id="text">Responsible consumption doesn't end with what we buy. It also includes what we do with the things we no longer need. Every year, huge amounts of food, clothes and household items are thrown away while they could still help someone else. Donating is one of the simplest ways to reduce waste, give resources a second life and support your community at the same time.</h2>
+				<p class="text">Responsible consumption doesn't end with what we buy. It also includes what we do with the things we no longer need. Every year, huge amounts of food, clothes and household items are thrown away while they could still help someone else. Donating is one of the simplest ways to reduce waste, give resources a second life and support your community at the same time.</p>
 
-  				<h2>Charities depend on the generosity of people like you to keep their work going. Your donations help them provide meals to families, warm clothes to people who need them and essential services to those facing difficult times. You don't need to give a lot to make a difference: every contribution counts. Explore the charities below and choose a cause that matters to you. Together, we can build a fairer and more sustainable future.</h2>
+  				<p class=text>Charities depend on the generosity of people like you to keep their work going. Your donations help them provide meals to families, warm clothes to people who need them and essential services to those facing difficult times. You don't need to give a lot to make a difference: every contribution counts. Explore the charities below and choose a cause that matters to you. Together, we can build a fairer and more sustainable future.</p>
 			</div>
 			<!-- Cards -->
 		<section class="donate-charities">
 				<h3>Charities you can support</h3>
-			<!-- Created one more div for all the cards -->
+	
 		<div class="donate-cards">
 
 			<div class="card" id="food">
- 			<img src="images/ac.food.jpg" class="card-img-top" alt="donate_food_image">
+ 			<img src="Images/ac.food.jpg" class="card-img-top" alt="donate_food_image">
   			<div class="card-body">
    		 	<h4 class="card-title">Charity Little Flower</h4>
    				<p class="card-text"> The Little Flower Penny Dinners was established in 1912. It was set up by the parish and local community in response to the high levels of poverty in the area and to provide food for those in need.</p>
-    			<a href="https://www.littleflower.ie/?gad_source=1&gad_campaignid=20036555171&gbraid=0AAAAApU9Z1-WiyROXS1u0U59xI9R5JuNB&gclid=Cj0KCQiAh9vXBhDKARIsAMooYhfz0tmabN8avtIuF8jzi1Q7BRcUnsLnuUc6rCTQTyL9Rhiw_NXH4s4aAqOMEALw_wcB" target="_blank" class="btn-solid theme-primary card-link">Read More</a>
+    			<a href="https://www.littleflower.ie/" target="_blank" class="btn-solid theme-primary card-link">Read More</a>
  			</div>	
 			</div>
 
 			<div class="card" id="clothes">
- 			<img src="images/ac.clothes.jpg" class="card-img-top" alt="donate_clothes_image">
+ 			<img src="Images/ac.clothes.jpg" class="card-img-top" alt="donate_clothes_image">
   			<div class="card-body">
    		 	<h4 class="card-title">Charity Oxfam Ireland</h4>
    				<p class="card-text">Oxfam is a global movement of people who fight inequality to end poverty and injustice. It's committed to ending poverty in the long-term, as well as addressing its devastating impacts right now. </p>
-    			<a href="https://www.oxfamireland.org/get-involved/shop-with-us?utm_source=shops&utm_medium=grants&utm_campaign=roi&ni=&gad_source=1&gad_campaignid=10031429998&gbraid=0AAAAACqoQc9Gv-hSKpxLL7Q3s8SJjPW6Q&gclid=Cj0KCQiAiJXYBhD_ARIsAAx2AHlfhTZB_WVas6XrDKBApV8hAFfSpib6K-xRQy2Ki1KkXp4UZPqzItsaApkREALw_wcB" target="_blank" class="btn-solid theme-primary card-link">Read More</a>
+    			<a href="https://www.oxfamireland.org/" target="_blank" class="btn-solid theme-primary card-link">Read More</a>
  			</div>	
 			</div>
 
 			<div class="card" id="environment">
- 			<img src="images/ac.environment.jpg" class="card-img-top" alt="donate_environment_image">
+ 			<img src="Images/ac.environment.jpg" class="card-img-top" alt="donate_environment_image">
   			<div class="card-body">
    		 	<h4 class="card-title">Charity Friends of the Earth</h4>
    				<p class="card-text">Friends of the Earth Ireland is a community at the heart of the growing movement here for a just world with zero pollution. It's part of the world’s largest grassroots environmental network, which celebrated its 50th anniversary in 2021.</p>
@@ -87,20 +86,21 @@
 			<form class="donate-form" id="suggest-form" novalidate>
   		<fieldset>
    			<legend>Suggest a Charity</legend>
-
+   			<!-- NAME -->
    			 <div class="form-row">
       			<div class="form-field">
         		<label for="name">Name</label>
         		<input type="text" id="name" name="name" required>
         		<span class="error-message" id="name-error" aria-live="polite"></span> <!-- message error -->
       		</div>
+      		<!-- EMAIL -->
       			<div class="form-field">
        			<label for="email">Email</label>
         		<input type="email" id="email" name="email" required>
         		<span class="error-message" id="email-error" aria-live="polite"></span> <!-- message error -->
      		</div>
     		</div>
-
+    		<!-- MESSAGE -->
     		<div class="form-field">
       		<label for="message">Message</label>
       		<textarea id="message" name="message" rows="6" required></textarea>
