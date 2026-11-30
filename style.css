@@ -279,9 +279,9 @@ Navigation for all pages
     font-weight: bold;
     margin-top: 20px;
 }
-  ----------------------
-  /* RECYCLE RESPOSIVE */
-  ----------------------
+/* ----------------------
+     RECYCLE RESPOSIVE 
+  ---------------------- */
 
 
 @media (max-width: 600px) {
@@ -333,6 +333,14 @@ Navigation for all pages
 #header-subtitle {
     padding-bottom: 30px;
     font-size: 2.2rem;
+}
+
+.text {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.4rem;
+    color: var(--color-green-dark);
+
+
 }
 
 .donate-charities h3 {
@@ -470,7 +478,7 @@ Navigation for all pages
 
 /*  -----------------
     Donate responsive 
-    -----------------*/
+    ----------------- */
 
 @media (max-width: 992px) {
     .header-donate .header-title { font-size: 3rem; left: 10%; }
