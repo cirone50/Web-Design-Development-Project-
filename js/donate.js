@@ -1,90 +1,57 @@
 // donate.js 
 
-// Form Elements
-const form = document.getElementById("suggest-form");
-const nameInput = document.getElementById("name");
-const emailInput = document.getElementById("email");
-const messageInput = document.getElementById("message");
+function validateForm() {
 
-// Error messages
-const nameError = document.getElementById("name-error");
-const emailError = document.getElementById("email-error");
-const textError = document.getElementById("text-error");
+const name = document.getElementById("name").value;
+const nameErr = document.getElementById("name-error");
+nameErr.textContent = "";
 
-//Counter and success message
-const messageCounter = document.getElementById("message-counter");
-const formSuccess = document.getElementById("form-success");
+const email = document.getElementById("email").value;
+const emailErr = document.getElementById("email-error");
+emailErr.textContent = "";
+
+const message = document.getElementById("message").value;
+const messageErr = document.getElementById("text-error");
+messageErr.textContent = "";
 
 
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    let isValid = true;
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-   //  NAME
-	if (nameInput.value.trim() === "") {
-        showError(nameInput, nameError, "Please enter your name.");
-        isValid = false;
-    } else {
-        showValid(nameInput, nameError);
-    }
-    // EMAIL
 
-    if (emailInput.value.trim() === "") {
-        showError(emailInput, emailError, "Please enter your email.");
-        isValid = false;
-    } else if (!emailPattern.test(emailInput.value.trim())) {
-	 	showError(emailInput, emailError, "Please enter a valid email, e.g. name@example.com");
-        isValid = false;
-    } else {
-        showValid(emailInput, emailError);
-    }
+let isValid = true;
 
-    // MESSAGE
+if (name === "" || name.length < 2 ) {
+		nameErr.textContent = "Please enter your name";
+		isValid = false;
+	}
 
-    if (messageInput.value.trim().length < 20) {
-        showError(messageInput, textError, "Your message must have at least 20 characters.");
-        isValid = false;
-    } else {
-        showValid(messageInput, textError);
+	if (email === "" || !email.includes("@") || !email.includes(".")) {
+		emailErr.textContent = "Invalid email";
+		isValid = false;
+	}
+
+	if (message === "" || message.length < 20) {
+		messageErr.textContent = "Your message must have at least 20 characters.";
+		isValid = false;
 	}
 
 	if (isValid) {
-		// Everything ok
-		const userName = nameInput.value.trim();
-        formSuccess.textContent = `Thank you, ${userName}! We'll review your suggestion.`;
-
-        form.reset();
-        messageCounter.textContent = "0 / 20 characters"; 
-        
-        nameInput.classList.remove("input-valid");
-        emailInput.classList.remove("input-valid");
-        messageInput.classList.remove("input-valid");
-	} else {
-		// Something wrong
-		formSuccess.textContent = "";
-	}
-});
-
-// CHARACTER COUNTER 
-	messageInput.addEventListener("input", function () {
-	const length = messageInput.value.trim().length;
-	messageCounter.textContent = `${length} / 20 characters`;
-});
-
-
-
-function showError(input, errorElement, message) {
-	errorElement.textContent = message;
-	input.classList.add("input-error");
-    input.classList.remove("input-valid");
+    const formSuccess = document.getElementById("form-success");
+    formSuccess.textContent = `Thank you, ${name}! We'll review your suggestion.`;
+    document.getElementById("suggest-form").reset();
+    messageCounter.textContent = "0 / 20 characters";
+    return false;
+} else {
+    return false;
 }
 
-
-function showValid(input, errorElement) {
-	errorElement.textContent = "";
-    input.classList.add("input-valid");
-    input.classList.remove("input-error");
 }
 
+// CHARACTER COUNTER
+const messageInput = document.getElementById("message");
+const messageCounter = document.getElementById("message-counter");
+
+messageInput.addEventListener("input", function () {
+    const length = messageInput.value.trim().length;
+    messageCounter.textContent = `${length} / 20 characters`;
+});
 

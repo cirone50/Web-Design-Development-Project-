@@ -83,20 +83,20 @@
 		<!-- Form -->
 		<div class="form-suggest">
 		
-			<form class="donate-form" id="suggest-form" novalidate>
+			<form class="donate-form" id="suggest-form" novalidate onsubmit="return validateForm()">
   		<fieldset>
    			<legend>Suggest a Charity</legend>
    			<!-- NAME -->
    			 <div class="form-row">
       			<div class="form-field">
         		<label for="name">Name</label>
-        		<input type="text" id="name" name="name" required>
+        		<input type="text" id="name" name="name" placeholder="Enter your name" required >
         		<span class="error-message" id="name-error" aria-live="polite"></span> <!-- message error -->
       		</div>
       		<!-- EMAIL -->
       			<div class="form-field">
        			<label for="email">Email</label>
-        		<input type="email" id="email" name="email" required>
+        		<input type="email" id="email" name="email" placeholder="Enter your email" required>
         		<span class="error-message" id="email-error" aria-live="polite"></span> <!-- message error -->
      		</div>
     		</div>
