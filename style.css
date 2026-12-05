@@ -525,11 +525,6 @@ Navigation for all pages
     font-size: 0.9rem;
 }
 
-
-.donate-form .input-valid {
-    border-color: var(--color-green-dark);
-}
-
 #form-success {
     color: var(--color-green-dark);
     font-weight: bold;
@@ -578,7 +573,7 @@ Navigation for all pages
         padding: 0 15px; 
     }
     .form-suggest .donate-form {
-         padding: 20px; 
+        padding: 20px; 
      }
     .donate-form .form-row { 
         gap: 20px; 
